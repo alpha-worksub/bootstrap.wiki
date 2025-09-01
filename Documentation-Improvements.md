@@ -12,7 +12,7 @@ The goal of this section is to provide a clear history of improvements in docume
 - Enhanced readability and formatting for consistency
 
 ## Related Pull Requests
-- 
+- [PR #2045](https://github.com/twbs/bootstrap/issues/2045)
 
 ## Contribution Guidelines
 If you would like to contribute to improving the documentation:
